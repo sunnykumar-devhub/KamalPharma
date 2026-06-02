@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
+  trailingSlash: true,
   images: {
     unoptimized: true,
     remotePatterns: [
@@ -13,6 +14,13 @@ const nextConfig = {
         hostname: 'i.pravatar.cc',
       },
     ],
+  },
+  webpack: (config) => {
+    config.ignoreWarnings = [
+      { module: /node_modules/ },
+      { file: /node_modules/ },
+    ];
+    return config;
   },
 };
 
