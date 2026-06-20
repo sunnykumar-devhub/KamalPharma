@@ -21,7 +21,7 @@ const Footer = () => {
         </svg>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20 relative z-10 pt-10">
+      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16 mb-20 relative z-10 pt-10">
         {/* Column 1: Branding & Bio */}
         <div className="space-y-8">
           <Logo variant="footer" />
@@ -31,9 +31,6 @@ const Footer = () => {
           <div className="flex items-center space-x-4">
             <a href="https://instagram.com/kamalpharma.patna" className="w-10 h-10 bg-white/5 border border-white/10 rounded-full flex items-center justify-center hover:bg-[#7A3E9D] hover:border-[#7A3E9D] transition-all duration-300">
               <Instagram size={16} />
-            </a>
-            <a href="#" className="w-10 h-10 bg-white/5 border border-white/10 rounded-full flex items-center justify-center hover:bg-[#7A3E9D] hover:border-[#7A3E9D] transition-all duration-300">
-              <Facebook size={16} />
             </a>
           </div>
         </div>
@@ -85,24 +82,6 @@ const Footer = () => {
               </li>
             ))}
           </ul>
-        </div>
-
-        {/* Column 4: Newsletter */}
-        <div>
-          <h4 className="text-sm font-black mb-8 uppercase tracking-[0.2em] text-[#7A3E9D]">Newsletter</h4>
-          <p className="text-gray-400 text-xs mb-6 font-medium">
-            Join our elite healthcare community for the latest medical updates.
-          </p>
-          <div className="relative group">
-            <input
-              type="email"
-              placeholder="Your Email Address"
-              className="w-full bg-white/5 border border-white/10 rounded-full py-4 pl-6 pr-14 focus:border-[#7A3E9D] focus:ring-1 focus:ring-[#7A3E9D] outline-none transition-all text-xs font-medium"
-            />
-            <button className="absolute right-2 top-2 bottom-2 w-10 bg-[#7A3E9D] rounded-full flex items-center justify-center hover:bg-[#3B1E4D] transition-all shadow-lg">
-              <Send size={16} className="text-white" />
-            </button>
-          </div>
         </div>
       </div>
 

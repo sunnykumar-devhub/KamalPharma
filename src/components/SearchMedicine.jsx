@@ -13,33 +13,23 @@ const SearchMedicine = () => {
         <div className="relative z-10 flex flex-col lg:flex-row items-center gap-16">
           <div className="flex-1 text-center lg:text-left">
             <h2 className="text-4xl lg:text-6xl font-black text-white mb-6 leading-tight">
-              Find Your <br /> Medicine Quickly
+              Explore Our <br /> Generic Medicines
             </h2>
             <p className="text-white/80 text-sm mb-10 max-w-lg leading-relaxed">
-              Search through our extensive database of certified medications, vitamins, 
-              and healthcare products. Available for home delivery.
+              We offer high-quality generic medications at affordable prices. 
+              Find the essential pharmaceuticals you need for your daily healthcare.
             </p>
-            
-            {/* Search Input */}
-            <div className="relative max-w-xl mx-auto lg:mx-0 group">
-              <input 
-                type="text" 
-                placeholder="Search by medicine name, symptoms..." 
-                className="w-full bg-white rounded-2xl py-6 pl-14 pr-32 outline-none text-gray-800 shadow-2xl font-medium"
-              />
-              <Search className="absolute left-6 top-1/2 -translate-y-1/2 text-gray-400 group-hover:text-[#7A3E9D] transition-colors" size={24} />
-              <button className="absolute right-3 top-3 bottom-3 bg-[#7A3E9D] text-white px-8 rounded-xl font-black text-[10px] uppercase tracking-widest hover:bg-[#3B1E4D] transition-colors">
-                Search
-              </button>
-            </div>
           </div>
 
           <div className="flex-1 grid grid-cols-2 gap-4">
-            {['Vitamins', 'Pain Relief', 'Cold & Flu', 'Diabetes'].map((cat, i) => (
-              <motion.div 
+            {['Paracetamol', 'Ibuprofen', 'Cetirizine', 'Amoxicillin'].map((cat, i) => (
+              <motion.a 
                 key={i}
+                href={`https://wa.me/919570001222?text=Hi,%20I%20am%20interested%20in%20buying%20${cat}.%20Is%20it%20available?`}
+                target="_blank"
+                rel="noopener noreferrer"
                 whileHover={{ scale: 1.05 }}
-                className="bg-white/10 backdrop-blur-md border border-white/20 p-8 rounded-3xl cursor-pointer group"
+                className="bg-white/10 backdrop-blur-md border border-white/20 p-8 rounded-3xl cursor-pointer group block"
               >
                 <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-[#7A3E9D] mb-6 group-hover:bg-[#7A3E9D] group-hover:text-white transition-all">
                   <Pill size={24} />
@@ -48,7 +38,7 @@ const SearchMedicine = () => {
                 <div className="flex items-center text-white/60 text-[10px] font-bold tracking-widest uppercase">
                   Explore <ChevronRight size={14} />
                 </div>
-              </motion.div>
+              </motion.a>
             ))}
           </div>
         </div>

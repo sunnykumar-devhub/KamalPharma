@@ -1,7 +1,7 @@
 'use client';
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Play, ArrowRight, ShieldCheck } from 'lucide-react';
+import { ArrowRight, ShieldCheck, MessageCircle } from 'lucide-react';
 import Image from 'next/image';
 
 const Hero = () => {
@@ -49,23 +49,18 @@ const Hero = () => {
             we bring healthcare excellence directly to your doorstep.
           </p>
           
-          <div className="flex flex-wrap gap-6 items-center">
-            <button className="btn-primary group flex items-center space-x-3 px-12 py-5">
-              <span>EXPLORE SERVICES</span>
-              <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
-            </button>
-            <button className="text-white font-black text-[10px] uppercase tracking-widest border-b-2 border-white/20 pb-1 hover:border-[#7A3E9D] transition-all">
-              Our Locations
-            </button>
-          </div>
-
           <div className="mt-16 flex items-center space-x-8">
             <div className="flex -space-x-3">
-              {[1, 2, 3, 4].map((i) => (
+              {[
+                "https://images.unsplash.com/photo-1607746882042-944635dfe10e?q=80&w=150&auto=format&fit=crop",
+                "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?q=80&w=150&auto=format&fit=crop",
+                "https://images.unsplash.com/photo-1624561172888-ac93c696e10c?q=80&w=150&auto=format&fit=crop",
+                "https://images.unsplash.com/photo-1609357605129-26f69add5d6e?q=80&w=150&auto=format&fit=crop"
+              ].map((src, i) => (
                 <div key={i} className="w-10 h-10 rounded-full border-2 border-[#1A0B2E] overflow-hidden relative">
                   <Image 
-                    src={`https://i.pravatar.cc/100?img=${i+10}`} 
-                    alt="User" 
+                    src={src} 
+                    alt="Patient" 
                     fill
                     className="object-cover"
                     sizes="40px"
@@ -91,9 +86,14 @@ const Hero = () => {
             <div className="absolute inset-0 bg-[#7A3E9D] rounded-full animate-ping opacity-20 scale-150"></div>
             <div className="absolute inset-0 bg-[#7A3E9D] rounded-full animate-pulse opacity-10 scale-125"></div>
             
-            <div className="w-32 h-32 bg-gradient-to-br from-[#7A3E9D] to-[#3B1E4D] rounded-full flex items-center justify-center text-white cursor-pointer relative shadow-[0_0_50px_rgba(122,62,157,0.5)] border border-white/10 group">
-              <Play size={40} className="fill-white group-hover:scale-110 transition-transform ml-2" />
-            </div>
+            <a 
+              href="https://wa.me/919570001222"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-32 h-32 bg-gradient-to-br from-[#7A3E9D] to-[#3B1E4D] rounded-full flex items-center justify-center text-white cursor-pointer relative shadow-[0_0_50px_rgba(122,62,157,0.5)] border border-white/10 group z-10"
+            >
+              <MessageCircle size={40} className="text-white group-hover:scale-110 transition-transform" />
+            </a>
           </motion.div>
           
           {/* Floating Award/Badge */}

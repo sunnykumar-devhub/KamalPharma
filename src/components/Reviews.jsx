@@ -6,24 +6,24 @@ import Image from 'next/image';
 
 const reviews = [
   {
-    name: 'Sarah Johnson',
-    role: 'Regular Customer',
-    image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop',
-    content: 'Kamalpharma has been my go-to for all medications. Their staff is incredibly professional and the delivery is always on time.',
-    stars: 5
-  },
-  {
-    name: 'Michael Chen',
-    role: 'Health Enthusiast',
-    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop',
-    content: 'The medicine search feature made it so easy to find exactly what I needed. Highly recommend their consultation services.',
-    stars: 5
-  },
-  {
-    name: 'Emma Williams',
+    name: 'Rahul Kumar',
     role: 'Local Resident',
-    image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop',
-    content: 'Exceptional service! They truly care about their patients. The "safety white" clean aesthetic of the pharmacy is also very reassuring.',
+    image: 'https://images.unsplash.com/photo-1624561172888-ac93c696e10c?q=80&w=200&auto=format&fit=crop',
+    content: 'Very reliable store on Govind Mitra Road. Almost all medicines are available here. Friendly behavior of staff and owner.',
+    stars: 5
+  },
+  {
+    name: 'Amit Singh',
+    role: 'Regular Customer',
+    image: 'https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?q=80&w=200&auto=format&fit=crop',
+    content: 'Best wholesale shop on Govind Mitra Road. The rates are very genuine compared to others in Patna.',
+    stars: 5
+  },
+  {
+    name: 'Priyanka Kumari',
+    role: "Patient's Daughter",
+    image: 'https://images.unsplash.com/photo-1607746882042-944635dfe10e?q=80&w=200&auto=format&fit=crop',
+    content: 'Genuine medicines and very fast service. They helped me get emergency life-saving drugs on time.',
     stars: 5
   }
 ];

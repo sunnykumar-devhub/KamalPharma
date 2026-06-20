@@ -3,6 +3,7 @@ import React from 'react';
 import { Syringe, ClipboardList, Package, ArrowRight, HandHeart } from 'lucide-react';
 import { motion } from 'framer-motion';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const services = [
   {
@@ -36,9 +37,12 @@ const ServicesList = () => {
           </div>
           <h2 className="text-4xl lg:text-6xl font-black text-[#3B1E4D]">What We Offer</h2>
         </div>
-        <button className="bg-gradient-to-r from-[#7A3E9D] to-[#3B1E4D] text-white px-10 py-4 rounded-2xl font-black text-[10px] uppercase tracking-widest shadow-xl">
+        <Link 
+          href="/services" 
+          className="bg-gradient-to-r from-[#7A3E9D] to-[#3B1E4D] text-white px-10 py-4 rounded-2xl font-black text-[10px] uppercase tracking-widest shadow-xl inline-block"
+        >
           View All Services
-        </button>
+        </Link>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
@@ -60,13 +64,9 @@ const ServicesList = () => {
               {service.icon}
             </div>
             <h3 className="text-2xl font-black text-[#3B1E4D] mb-4">{service.title}</h3>
-            <p className="text-gray-500 text-xs leading-relaxed mb-8">
+            <p className="text-gray-500 text-xs leading-relaxed">
               {service.description}
             </p>
-            <button className="flex items-center space-x-2 text-[10px] font-black text-[#7A3E9D] uppercase tracking-widest group-hover:translate-x-2 transition-transform">
-              <span>Read More</span>
-              <ArrowRight size={14} />
-            </button>
           </motion.div>
         ))}
       </div>
@@ -81,7 +81,6 @@ const ServicesList = () => {
             Boost your immunity with our curated selection of high-grade supplements. 
             Now available with same-day delivery across Bali.
           </p>
-          <button className="btn-primary">Shop Collection</button>
         </div>
         <div className="flex-1 relative z-10 w-full lg:w-auto">
           <div className="relative h-[300px] lg:h-[400px] w-full">

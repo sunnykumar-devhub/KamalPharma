@@ -45,10 +45,6 @@ const Mission = () => {
                 </div>
               </div>
             </div>
-
-            <button className="bg-gradient-to-r from-[#7A3E9D] to-[#3B1E4D] text-white px-10 py-5 rounded-2xl font-black text-[10px] uppercase tracking-widest shadow-2xl">
-              View All Details
-            </button>
           </motion.div>
         </div>
 
