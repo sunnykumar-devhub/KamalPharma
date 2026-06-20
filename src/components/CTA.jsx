@@ -29,9 +29,14 @@ const CTA = () => {
           <p className="text-gray-300 text-sm leading-relaxed mb-10 max-w-2xl mx-auto">
             Providing premium pharmaceuticals and health supplements to keep you at your best.
           </p>
-          <button className="btn-primary px-10 py-4">
-            Shop Now
-          </button>
+          <a 
+            href="https://wa.me/919570001222"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary px-10 py-4 inline-block"
+          >
+            Order on WhatsApp
+          </a>
         </motion.div>
       </div>
     </section>

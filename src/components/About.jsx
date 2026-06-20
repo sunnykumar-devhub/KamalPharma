@@ -3,6 +3,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Phone } from 'lucide-react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const About = () => {
   return (
@@ -72,13 +73,21 @@ const About = () => {
             </div>
 
             <div className="flex flex-wrap gap-4">
-              <button className="btn-primary">
-                Read More
-              </button>
-              <button className="btn-secondary flex items-center space-x-2">
+              <a 
+                href="https://instagram.com/kamalpharma.patna" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="btn-primary inline-flex items-center justify-center"
+              >
+                Instagram
+              </a>
+              <Link 
+                href="/contact" 
+                className="btn-secondary flex items-center space-x-2 inline-flex"
+              >
                 <Phone size={14} />
                 <span>Contact Us</span>
-              </button>
+              </Link>
             </div>
           </motion.div>
         </div>
